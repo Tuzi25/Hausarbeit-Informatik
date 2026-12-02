@@ -7,4 +7,6 @@
 ## Die Entwicklung der Röhren-Computer
 ## Die Entwickolung der Transistoren
 
-##Zusammenfassung
+## Zusammenfassung
+
+## Literatur
